@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jesús & María | Invitación Digital</title>
+  <meta name="description" content="Estás invitado a una celebración mágica de cumpleaños." />
+  <meta property="og:title" content="Cumpleaños de Jesús & María" />
+  <meta property="og:description" content="Confirma tu asistencia y revisa todos los detalles de la fiesta." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Montserrat:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,700;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <audio id="bgMusic" loop preload="none">
+    <source src="musica.mp3" type="audio/mpeg" />
+  </audio>
+
+  <button id="musicBtn" class="music-btn" type="button" aria-label="Activar o pausar música">
+    <span aria-hidden="true">♪</span>
+  </button>
+
+  <main class="app-shell">
+    <section class="hero section reveal" aria-labelledby="heroTitle">
+      <span class="decor decor-card-one" aria-hidden="true">♥</span>
+      <span class="decor decor-card-two" aria-hidden="true">♣</span>
+      <span class="decor decor-star-one" aria-hidden="true">✦</span>
+      <span class="decor decor-star-two" aria-hidden="true">✧</span>
+
+      <div class="hero-kicker">Prepárate para una aventura inolvidable</div>
+      <h1 id="heroTitle" class="hero-heading">
+        Estás invitado<br>
+        <span>a una celebración mágica</span>
+      </h1>
+
+      <div class="hero-art">
+        <img src="assets/celebracion-magica.png" alt="Jesús y María celebran su cumpleaños" />
+      </div>
+
+      <p class="hero-copy">Prepárate para una tarde llena de magia, diversión y fantasía.</p>
+
+      <div class="hero-date-card">
+        <span>Cumpleaños</span>
+        <strong>11 de julio</strong>
+        <small>12:30 p.m. a 4:00 p.m.</small>
+      </div>
+    </section>
+
+    <section class="countdown-section section reveal" aria-labelledby="countdownTitle">
+      <div class="section-heading">
+        <span class="section-icon" aria-hidden="true">⏱</span>
+        <div>
+          <p class="section-kicker">Cuenta regresiva</p>
+          <h2 id="countdownTitle">Falta poco para verte</h2>
+        </div>
+      </div>
+
+      <div id="countdown" class="countdown-grid" aria-live="polite">
+        <div class="time-card"><strong id="days">00</strong><span>Días</span></div>
+        <div class="time-card"><strong id="hours">00</strong><span>Horas</span></div>
+        <div class="time-card"><strong id="minutes">00</strong><span>Min</span></div>
+        <div class="time-card"><strong id="seconds">00</strong><span>Seg</span></div>
+      </div>
+    </section>
+
+    <section class="favorites-section section reveal" aria-labelledby="favoritesTitle">
+      <div class="section-heading">
+        <span class="section-icon" aria-hidden="true">♥</span>
+        <div>
+          <p class="section-kicker">Sus mundos favoritos</p>
+          <h2 id="favoritesTitle">Detalles que hacen única esta celebración</h2>
+        </div>
+      </div>
+
+      <div class="favorites-grid">
+        <article class="favorite-card favorite-jesus">
+          <div>
+            <strong>Jesús</strong>
+            <p>Es fan de Alicia en el País de las Maravillas.</p>
+          </div>
+        </article>
+        <article class="favorite-card favorite-maria">
+          <div>
+            <strong>María</strong>
+            <p>Ama todo lo que brilla, es rosa y está lleno de magia.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="location-section section reveal" aria-labelledby="locationTitle">
+      <div class="section-heading">
+        <span class="section-icon heart-icon" aria-hidden="true">♥</span>
+        <div>
+          <p class="section-kicker">Ubicación</p>
+          <h2 id="locationTitle"><span>Te esperamos en</span> Sky Fun</h2>
+        </div>
+      </div>
+
+      <article class="location-card">
+        <p class="address">Av. Paseo Tollocan 600, Sector Progreso, 50150 Toluca de Lerdo, Estado de México.</p>
+        <iframe
+          class="map-frame"
+          title="Mapa de Sky Fun"
+          src="https://www.google.com/maps?q=Sky%20Fun%20Av.%20Paseo%20Tollocan%20600%20Sector%20Progreso%20Toluca%20Estado%20de%20Mexico&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <a class="primary-btn" href="https://maps.google.com/?q=Sky%20Fun%20Av.%20Paseo%20Tollocan%20600%20Sector%20Progreso%20Toluca%20Estado%20de%20Mexico" target="_blank" rel="noopener">Ver ubicación en Google Maps</a>
+      </article>
+    </section>
+
+    <section class="details-section section reveal" aria-labelledby="detailsTitle">
+      <div class="section-heading">
+        <span class="section-icon" aria-hidden="true">✦</span>
+        <div>
+          <p class="section-kicker">Detalles importantes</p>
+          <h2 id="detailsTitle">Toma nota antes de llegar</h2>
+        </div>
+      </div>
+
+      <div class="detail-list">
+        <article class="detail-card">
+          <span class="detail-icon" aria-hidden="true">👤</span>
+          <div>
+            <strong>Solo se permite un papá por niño</strong>
+            <p>Tenlo presente para que todos puedan disfrutar mejor la fiesta.</p>
+          </div>
+        </article>
+        <article class="detail-card">
+          <span class="detail-icon" aria-hidden="true">🧦</span>
+          <div>
+            <strong>Si tienes calcetas para saltar, tráelas</strong>
+            <p>Te ayudarán a jugar y moverte con más comodidad.</p>
+          </div>
+        </article>
+        <article class="detail-card">
+          <span class="detail-icon" aria-hidden="true">⏰</span>
+          <div>
+            <strong>Sé puntual</strong>
+            <p>La fiesta dura 3 horas, así que llega a tiempo para disfrutarla desde el inicio.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing-section section reveal" aria-labelledby="closingTitle">
+      <span class="closing-mark" aria-hidden="true">♥</span>
+      <p class="section-kicker">No faltes</p>
+      <h2 id="closingTitle">Te esperamos para vivir una tarde inolvidable</h2>
+      <p>Confirma tu asistencia y prepárate para entrar a una celebración llena de magia, juegos y fantasía.</p>
+    </section>
+
+    <section id="rsvp" class="rsvp-section section reveal" aria-labelledby="rsvpTitle">
+      <p class="section-kicker">Confirmación</p>
+      <h2 id="rsvpTitle">Confirma tu asistencia</h2>
+      <a class="whatsapp-btn" href="https://wa.me/527223969556?text=Hola%2C%20confirmo%20mi%20asistencia%20a%20la%20fiesta%20de%20Jes%C3%BAs%20%26%20Mar%C3%ADa%20el%2011%20de%20julio.%20%C2%A1Nos%20vemos%20ah%C3%AD%21" target="_blank" rel="noopener">
+        <svg class="whatsapp-icon" aria-hidden="true" viewBox="0 0 32 32">
+          <path d="M16.04 3.2A12.67 12.67 0 0 0 5.1 22.26L3.7 28.8l6.7-1.34A12.65 12.65 0 1 0 16.04 3.2Zm0 22.96c-1.9 0-3.76-.52-5.38-1.5l-.38-.23-3.98.8.83-3.86-.25-.4a10.3 10.3 0 1 1 9.16 5.2Zm5.65-7.72c-.3-.15-1.82-.9-2.1-1-.28-.1-.48-.15-.68.15-.2.3-.78 1-.96 1.2-.18.2-.35.22-.65.07-.3-.15-1.28-.47-2.44-1.5-.9-.8-1.5-1.78-1.68-2.08-.17-.3-.02-.47.13-.62.13-.13.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.08-.15-.68-1.64-.93-2.25-.24-.58-.5-.5-.68-.5h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.03-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.54.72.3 1.28.49 1.72.62.72.23 1.38.2 1.9.12.58-.08 1.82-.74 2.08-1.46.26-.72.26-1.33.18-1.46-.08-.13-.28-.2-.58-.35Z" />
+        </svg>
+        Confirmar mi asistencia
+      </a>
+    </section>
+
+    <footer class="footer">
+      <p class="footer-invite">Te esperamos para compartir una celebración mágica.</p>
+      <a class="agency-link" href="https://wa.me/527292492080?text=Hola%20HOOK,%20vi%20la%20invitaci%C3%B3n%20digital%20de%20Jes%C3%BAs%20y%20Mar%C3%ADa%20y%20me%20gustar%C3%ADa%20cotizar%20un%20proyecto" target="_blank" rel="noopener">
+        <span>¿TE GUSTÓ ESTA INVITACIÓN PARA TU PRÓXIMO EVENTO O NEGOCIO?</span>
+        <img class="agency-logo" src="assets/logo-hook.png" alt="HOOK Marketing Digital" />
+        <p>Creamos experiencias digitales que enamoran. Contáctanos.</p>
+      </a>
+    </footer>
+  </main>
+
+  <script>
+    const targetDate = new Date('July 11, 2026 12:30:00').getTime();
+    const countdown = setInterval(() => {
+      const now = new Date().getTime();
+      const distance = targetDate - now;
+
+      if (distance < 0) {
+        clearInterval(countdown);
+        document.getElementById('countdown').innerHTML = "<p class='ended'>¡La fiesta ha comenzado!</p>";
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      document.getElementById('days').innerText = String(days).padStart(2, '0');
+      document.getElementById('hours').innerText = String(hours).padStart(2, '0');
+      document.getElementById('minutes').innerText = String(minutes).padStart(2, '0');
+      document.getElementById('seconds').innerText = String(seconds).padStart(2, '0');
+    }, 1000);
+
+    const musicBtn = document.getElementById('musicBtn');
+    const bgMusic = document.getElementById('bgMusic');
+
+    musicBtn.addEventListener('click', async () => {
+      if (bgMusic.paused) {
+        await bgMusic.play();
+        musicBtn.classList.add('is-playing');
+        musicBtn.innerHTML = '<span aria-hidden="true">❚❚</span>';
+      } else {
+        bgMusic.pause();
+        musicBtn.classList.remove('is-playing');
+        musicBtn.innerHTML = '<span aria-hidden="true">♪</span>';
+      }
+    });
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('is-visible');
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
